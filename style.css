@@ -6,7 +6,7 @@ header,nav,.brand,.bar,.links,footer,.features a{display:flex;align-items:center
 header,footer,.bar{justify-content:space-between}
 header{min-height:90px;border-bottom:1px solid var(--line)}
 .brand{gap:15px;font:1.55rem Georgia;color:#281f22}
-.brand i{display:grid;place-items:center;background:var(--red);color:white;width:45px;height:45px;font:italic 1.28rem Georgia;letter-spacing:-.13em;padding-right:4px;border-radius:50%}
+.brand i{display:block;flex:none;width:45px;height:45px;background:center/contain no-repeat url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI1MCIgZmlsbD0iIzg5MWMzNCIvPjxnIGZpbGw9IndoaXRlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxLjM1IDEuNykiPjxwYXRoIGQ9Ik0xNCAzOUMxMSAzMyAyMCAyOSAyNCAzNkwzMSA0OUw0MCAzN1E0MiAzNCAzNyAzNFYzM0g0NVYzNFE0NSAzNCA0MiAzN0wzMiA1MUwzMCA2MlEyOSA2NiAzNSA2NkwzNC44IDY3SDE5TDE5LjIgNjZRMjUgNjYgMjUuNSA2MkwyNy41IDUxTDIwIDM3QzE4IDMzIDE0IDM0IDE1IDM4WiIvPjxwYXRoIGQ9Ik00OCAzM0g1OVYzNFE1NCAzNCA1NSAzOUw1NyA1OUw2NiA0MFE2NiAzNCA2MiAzNFYzM0g3NVYzNFE3MCAzNCA3MC41IDM5TDcyLjUgNTlDNzkgNDYgODQgMzUgODEgMzVDNzggMzYgNzcgMzIgODEgMzJDODggMzIgODEgNDUgNzEgNjdINzBMNjYuNSA0M0w1NSA2N0g1NEw1MCAzOFE1MCAzNSA0OCAzNFoiLz48L2c+PC9zdmc+");color:transparent;font-size:0}
 nav,footer,.links,.bar a,article a,.event a,.split a,.date,.meta{font:1rem/1.55 var(--sans)}
 nav{gap:clamp(20px,3vw,42px)}
 a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#bc9198}
